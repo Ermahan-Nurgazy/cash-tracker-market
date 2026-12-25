@@ -1,0 +1,8 @@
+{
+  "name": "cash-tracker-plugin",
+  "description": "Инстурмент для стандартной работы над проектом",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nurgazy Yermakhan"
+  }
+}

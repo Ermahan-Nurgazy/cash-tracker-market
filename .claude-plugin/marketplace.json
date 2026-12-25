@@ -1,0 +1,19 @@
+{
+  "name": "cash-tracker",
+  "owner": {
+    "name": "Nurgazy Yermakhan",
+    "email": "malgazhdar.ermahan@gmail.com"
+  },
+  "metadata": {
+    "description": "Инстурменты для стандартной работы над проектом",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "cash-tracker-plugin",
+      "source": "./plugins/cash-tracker-plugin",
+      "description": "Инстурмент для стандартной работы над проектом",
+      "version": "1.0.0"
+    }
+  ]
+}
